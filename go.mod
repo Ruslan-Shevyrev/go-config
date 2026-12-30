@@ -1,4 +1,4 @@
-module github.com/Ruslan-Shevyrev/Config_GO
+module github.com/Ruslan-Shevyrev/go-config
 
 go 1.24.0
 
